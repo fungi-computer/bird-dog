@@ -1,5 +1,12 @@
 # @fungi.computer/bird-dog
 
+## 0.3.11
+
+### Patch Changes
+
+- Updated dependencies
+  - @fungi.computer/watchdog@0.1.8
+
 ## 0.3.10
 
 ### Patch Changes
