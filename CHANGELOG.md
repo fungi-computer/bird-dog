@@ -1,5 +1,16 @@
 # @fungi.computer/bird-dog
 
+## 0.3.25
+
+### Patch Changes
+
+- Changes since 0.3.24:
+
+  - fix(tooling): pack each package once for every stranger proof
+
+- Updated dependencies
+  - @fungi.computer/watchdog@0.4.2
+
 ## 0.3.24
 
 ### Patch Changes
