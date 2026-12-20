@@ -1,5 +1,14 @@
 # @fungi.computer/bird-dog
 
+## 0.3.27
+
+### Patch Changes
+
+- Changes since 0.3.26:
+
+  - fix(hub): type every Session author so setup completes for the signed-in
+    member
+
 ## 0.3.26
 
 ### Patch Changes

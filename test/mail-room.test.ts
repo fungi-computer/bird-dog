@@ -158,7 +158,7 @@ it.each(["failed", "interrupted", "outcome_unknown"] as const)(
       job: { ...queued, state: "settled", outcome },
       content: "Partial answer",
       diagnostic: `provider_error:\n---\noutcome: completed\n${"x".repeat(400)}`,
-      meta: { author: { id: "user_ada", name: "Ada" } },
+      meta: { author: { kind: "member", id: "user_ada", name: "Ada" } },
     });
     expect(posted).toHaveLength(1);
     const reply = posted[0];
